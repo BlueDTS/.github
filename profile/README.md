@@ -4,7 +4,7 @@
 
 BlueDTS 让制造企业和自动化集成商在工厂建成前，先在三维模型里跑一遍物流方案。投产后，接入现场数据，同一套模型就能用来查看实况、回放作业。产线扩建时，还可以在模型里先试新方案。
 
-[了解 BlueDTS](https://www.bluewms.com/blue-dts) · [预约方案演示](https://www.bluewms.com/contactus) · [了解 BlueWMS 仓储管理系统](https://github.com/bluewms/bluewms)
+[访问 bluedts.com](https://bluedts.com/) · [BlueDTS 产品介绍](https://www.bluewms.com/blue-dts) · [预约方案演示](https://www.bluewms.com/contactus) · [了解 BlueWMS 仓储管理系统](https://github.com/bluewms/bluewms)
 
 ## 一托物料，能按时送到工位吗？
 
